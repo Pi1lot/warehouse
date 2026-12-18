@@ -1,0 +1,11 @@
+scenario                                        runs    mean_ms     min_ms     max_ms
+-------------------------------------------------------------------------------------
+GET /api/products?page=1 (list)                    5     27.104     25.779     29.491
+GET /api/products/<id>                             5      4.057      3.853      4.240
+GET /api/products?search_text=<name>&page=1        5    296.573    265.046    337.819
+GET /api/products?category=<name>&page=1           5      8.835      8.370      9.946
+GET /api/products?brand=<name>&page=1              5      9.177      8.500     11.193
+GET /api/categories                                5      2.511      2.433      2.571
+GET /api/products/stats                            5    693.809    645.094    730.524
+PUT /api/categories/<id> -> 'Beauty (bench)'       5      4.291      4.210      4.411
+PUT /api/categories/<id> -> 'Beauty'               5      5.616      4.764      6.750
